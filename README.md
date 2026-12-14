@@ -1,32 +1,33 @@
-# React + TypeScript + Vite
+# VeloPay — Cross-Border Payment Prototype
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+An interactive fintech prototype focused on transparent, low-friction international money transfers. Designed and built as a UX/UI & Frontend portfolio case study.
 
-Currently, two official plugins are available:
+🔗 **Live Demo:** [velopay-prototype.vercel.app](https://velopay-prototype.vercel.app/)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## Overview & UX Goals
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+International bank transfers often suffer from hidden fees, fluctuating exchange rates, and anxiety-inducing form errors. **VeloPay** addresses these friction points through a guided 4-step flow:
 
-## Expanding the Oxlint configuration
+1. **Amount & Fees:** Real-time FX conversion (`USD` to `EUR` / `GBP`), upfront fee calculation (`0.09%`, min. `$4.50`), estimated savings vs. traditional SWIFT wires, and a live **30-minute guaranteed exchange rate timer**.
+2. **Recipient & Validation:** Business vs. Individual recipient toggle, automatic IBAN formatting, and real-time **ISO 13616 (MOD 97) checksum validation** with bank/network recognition (`SEPA Instant`) and one-click test IBANs.
+3. **Review & Confirm:** Clear breakdown of total cost, guaranteed rate, editable payment reference, and final confirmation state.
+4. **Tracking & Receipt:** Live transfer status timeline and downloadable transaction receipt (`.txt`).
 
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `tsrs` and editing `.oxlintrc.json`:
+---
 
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
-```
+## Tech Stack
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+- **React 19** & **TypeScript**
+- **Vite**
+- **Tailwind CSS**
+- **Lucide React** (icons)
+
+---
+
+## Running Locally
+
+```bash
+npm install
+npm run dev
