@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+body {
+  background-color: #E5E9F0;
+  color: #0F172A;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
